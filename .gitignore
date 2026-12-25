@@ -1,0 +1,8 @@
+.pio/
+.vscode/
+.clangd
+compile_commands.json
+.DS_Store
+*.pyc
+__pycache__/
+logs/
